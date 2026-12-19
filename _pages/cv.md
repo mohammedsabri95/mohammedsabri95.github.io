@@ -9,13 +9,13 @@ redirect_from:
 
 ## Current appointment
 
-**Postdoctoral Research Fellow in Statistics**, King Abdullah University of Science and Technology (KAUST), Saudi Arabia — [GeoHealth group](https://geohealth.kaust.edu.sa/).
+**Postdoctoral Research Fellow in Statistics**, King Abdullah University of Science and Technology (KAUST), Saudi Arabia — [GeoHealth group](https://geohealth.kaust.edu.sa/). January 2026 – present.
 
 [KAUST profile](https://cemse.kaust.edu.sa/profiles/mohammed-sabri) · [Email](mailto:mohammed.sabri@kaust.edu.sa)
 
 ## Previous appointment
 
-Postdoctoral Researcher, Department of Mathematics and Physics, University of Campania “Luigi Vanvitelli”, Italy.
+Postdoctoral Researcher, Department of Mathematics and Physics, University of Campania “Luigi Vanvitelli”, Italy (appointment began December 2024).
 
 ## Education
 * Ph.D., Università degli Studi della Campania “Luigi Vanvitelli” (December 2024)
@@ -23,6 +23,8 @@ Postdoctoral Researcher, Department of Mathematics and Physics, University of Ca
 * M.S. in Applied Mathematics and Data Science, Sidi Mohamed Ben Abdellah University
 * B.S. in Applied Mathematics, Chouaib Doukkali University
 
-## Previous CV (PDF)
+## Curriculum vitae (PDF)
 
-[Download the archived CV](/files/pdf/Mohammed_Sabri_CV.pdf). This version predates my appointment at KAUST and contains historical affiliation and contact information.
+[Download my updated CV (PDF)](/files/pdf/Mohammed_Sabri_CV.pdf).
+
+<iframe src="/files/pdf/Mohammed_Sabri_CV.pdf" title="Mohammed Sabri - Curriculum Vitae" width="100%" height="650" style="border: 1px solid #ddd;"></iframe>
