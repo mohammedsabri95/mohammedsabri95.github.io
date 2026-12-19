@@ -9,8 +9,8 @@
 locale                   : "en-US"
 title                    : "Homepage of Mohammed Sabri"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : "personal description"
+name                     : &name "Mohammed Sabri"
+description              : "Mohammed Sabri | Postdoctoral Research Fellow in Statistics at KAUST"
 url                      : https://mohammedsabri95.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "mohammedsabri95/mohammedsabri95.github.io"
@@ -82,14 +82,14 @@ analytics:
 author:
   name             : "Mohammed Sabri"
   avatar           : "https://s.gravatar.com/avatar/0c88cc431a637b5aeff32b47ca656b2b?s=300g"
-  bio              : "Ph.D. student at Campania Luigi Vanvitelli University"
-  location         : "Caserta, Italy"
-  employer         :
+  bio              : "Postdoctoral Research Fellow in Statistics"
+  location         : "Thuwal, Saudi Arabia"
+  employer         : "KAUST"
   #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?view_op=list_works&hl=en&authuser=3&hl=en&user=i0URBrYAAAAJ&authuser=3"
-  email            : "mohammed.sabri@unicampania.it"
+  email            : "mohammed.sabri@kaust.edu.sa"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
-  uri              :
+  uri              : "https://cemse.kaust.edu.sa/profiles/mohammed-sabri"
   bitbucket        :
   codepen          :
   dribbble         :

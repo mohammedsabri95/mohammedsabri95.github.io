@@ -8,14 +8,19 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! I'm **Mohammed Sabri**, a researcher in theoretical machine learning and statistics. I am a **Postdoctoral Researcher** (STAT/01) in the [the Department of Mathematics and Physics](https://www.matfis.unicampania.it/) at [the University of Campania "Luigi Vanvitelli"](https://international.unicampania.it/index.php/en/) (host: Prof. [Rosanna Verde](https://www.researchgate.net/profile/Rosanna_Verde)); I received my PhD there in December 2024. My work develops statistical learning methods for sustainability and climate risk, with interests in high-dimensional classification, functional data, and optimal transport.
+Welcome! I'm **Mohammed Sabri**, a **Postdoctoral Research Fellow in Statistics** at [King Abdullah University of Science and Technology (KAUST)](https://www.kaust.edu.sa/), working with the [Geospatial Statistics and Health Surveillance (GeoHealth)](https://geohealth.kaust.edu.sa/) group. My research focuses on statistical machine learning, functional data analysis, optimal transport, and spatial statistics, with applications in health and environmental sciences.
+
+Previously, I was a postdoctoral researcher in the [Department of Mathematics and Physics](https://www.matfis.unicampania.it/) at the [University of Campania "Luigi Vanvitelli"](https://international.unicampania.it/index.php/en/), where I received my PhD in December 2024 (host and supervisor: Prof. [Rosanna Verde](https://www.researchgate.net/profile/Rosanna_Verde)).
+
+[Official KAUST profile](https://cemse.kaust.edu.sa/profiles/mohammed-sabri).
 
 # 💼 Research Interests
 - Statistical Machine Learning
-- High-dimensional Classification
 - Functional Data Analysis
-- Novel Classification Algorithms
-- Applications in Finance and Healthcare
+- Optimal Transport
+- Spatial and Spatio-temporal Statistics
+- Clustering and Classification
+- Applications in Health and Environmental Sciences
 
 # 📝 Selected Publications
 
@@ -60,10 +65,6 @@ I'm always eager to collaborate on innovative projects and engage in discussions
 
 <section id="contact">
     <h2>📍 Contact</h2>
-    <p>Email: mohammed.sabri@unicampania.it</p>
-    <p>Phone: +39 334 7162144</p>
-    <p>Address: Via Calore 34, Caserta, Italy</p>
-    <div class="map-responsive">
-        <!-- Google Maps iframe here -->
-    </div>
+    <p>Email: <a href="mailto:mohammed.sabri@kaust.edu.sa">mohammed.sabri@kaust.edu.sa</a></p>
+    <p>King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia</p>
 </section>
